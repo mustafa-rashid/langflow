@@ -1,5 +1,9 @@
 const SvgThoughtSpot = (props) => (
+<<<<<<< HEAD
   <svg
+=======
+  <svg 
+>>>>>>> 926c119af (Feat: Add ThoughtSpot query component)
     focusable="false"
     width="512"
     height="512"
