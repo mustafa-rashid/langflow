@@ -42,8 +42,8 @@ class ThoughtSpotQueryComponent(Component):
             url = urljoin(self.instance_url, "/api/rest/2.0/ai/answer/create")
             csv_url = urljoin(self.instance_url, "/api/rest/2.0/report/answer")
 
-            headers = { "Content-Type": "application/json", "Authorization": "Bearer " + self.api_key }
-            query_payload = { "query": self.query, "metadata_identifier": self.model_id }
+            headers = {"Content-Type": "application/json", "Authorization": "Bearer " + self.api_key}
+            query_payload = {"query": self.query, "metadata_identifier": self.model_id}
 
             async with httpx.AsyncClient() as client:
                 # First POST to create the answer
